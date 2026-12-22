@@ -1,97 +1,135 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0a1f,50:4c1d95,100:a855f7&height=200&section=header&text=Juan%20Martín%20Michaux&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
-
-</div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3500&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingeniería+en+Informática;Full+Stack+Developer;Python+%7C+Java+%7C+React;APIs+%E2%80%A2+Microservicios+%E2%80%A2+Web+Apps;Construyendo+proyectos+de+software"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=Juan%20Martín%20Michaux&fontSize=42&fontColor=FFFFFF&desc=Software%20Engineering&descSize=22&descAlignY=72"/>
 
-</div>
+<b>Software Development · Product Engineering · AI</b>
 
-<h2 align="center">👋 Hola, soy Juan Martín!</h2>
-
-<p align="center">
-  <img width="540" title="Working hard" alt="Juan Martín trabajando" src="./workingHard.gif"/>
-</p>
-
-<!-- GIF anterior:
-<p align="center">
-  <img title="Juan Martin" alt="Juan Martin" src="https://raw.githubusercontent.com/Juannnma/Juannnma/main/un%20dia%20en%20la%20oficina.gif"/>
-</p>
--->
-
-<h2>👨‍💻 Sobre mí</h2>
-
-🎓 Estudiante avanzado de **Ingeniería en Informática**  
-
-💻 Desarrollador **Full Stack**
-
-🚀 Enfocado en el desarrollo de:
-
-- APIs REST
-- Microservicios
-- Aplicaciones web y móviles
-- Arquitecturas escalables
-
-📍 San Rafael, Mendoza — Argentina
-
----
-<h2>⚡ Tecnologías</h2>
-
-<p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-</p>
-
-<p>
-  <b>Backend:</b> Python · Java · APIs REST · Microservicios<br>
-  <b>Frontend / Mobile:</b> React · React Native · HTML5 · CSS3<br>
-  <b>Bases de datos:</b> PostgreSQL · MySQL · MongoDB<br>
-  <b>DevOps y herramientas:</b> Docker · Git · GitHub · CI/CD · Cloud deployment
-</p>
-
----
-
-<h2>📊 Estadísticas de GitHub</h2>
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=Juannnma&show_icons=true&include_all_commits=true&count_private=true&theme=midnight-purple"/>
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Juannnma&layout=compact&langs_count=8&theme=midnight-purple"/>
-
-</div>
-
-<h3 align="center">🐍 Mi año en código, commit a commit.</h3>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg">
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg">
-  </picture>
-</div>
-
----
-
-<h2>🌐 Contacto</h2>
-
-<div align="center">
+<p>San Rafael, Mendoza — Argentina</p>
 
 <a href="https://www.linkedin.com/in/juan-martin-michaux-163464242/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
+<a href="mailto:mjuammartin@gmail.com">
+  <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## Sobre mí
+
+Desarrollador Full Stack y estudiante avanzado de Ingeniería en Informática en la Universidad de Mendoza, con experiencia profesional en el desarrollo de aplicaciones web, móviles y productos digitales.
+
+Mi enfoque combina el desarrollo de software, la arquitectura de sistemas, la automatización de procesos y la inteligencia artificial aplicada.
+
+### Áreas de interés
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+**Backend Development**
+
+APIs REST · Bases de datos · Arquitectura
+
+</td>
+<td align="center" width="50%">
+
+**Full Stack Development**
+
+Web · Frontend · Mobile
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**Product Engineering**
+
+Diseño e implementación de soluciones
+
+</td>
+<td align="center" width="50%">
+
+**AI & Automation**
+
+Inteligencia artificial · Automatización
+
+</td>
+</tr>
+</table>
+
+---
+
+## Proyectos destacados
+
+| Proyecto | Descripción |
+|---|---|
+| **Plataforma de Trámites Digitales** | Gobierno de Tucumán |
+| **Sistema de Gestión de Talleres** | Municipalidad de San Rafael |
+| **ZaTek** | Backend de una plataforma educativa |
+| **VitalWatch** | Monitoreo remoto de salud mediante wearables |
+| **Astoria** | Desarrollo web institucional |
+
+> **Nota sobre los repositorios**
+>
+> Parte de mi experiencia profesional corresponde a proyectos con repositorios privados para empresas e instituciones públicas. Puedo ampliar información sobre las soluciones desarrolladas, su arquitectura y mis contribuciones mediante contacto directo, respetando su confidencialidad.
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,java,spring"/>
+
+### Frontend & Mobile
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+
+### DevOps & Cloud
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,azure"/>
+
+### AI & Automation
+
+<img src="https://img.shields.io/badge/Claude-1E293B?style=for-the-badge&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cursor-1E293B?style=for-the-badge&logo=cursor&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI%20Codex-1E293B?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-1E293B?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
+
+</div>
+
+---
+
+<h2 align="center">GitHub Activity</h2>
+
+<div align="center">
+
+<img width="48%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Juannnma&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img width="48%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juannnma&layout=compact&theme=github_dark&hide_border=true"/>
+
+</div>
+
+<h3 align="center">Contribution Activity</h3>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg">
+  <img width="100%" alt="Contribution Activity" src="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg">
+</picture>
 
 </div>
 
@@ -99,14 +137,18 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Juannnma&label=Visitas%20al%20perfil&color=7c3aed&style=flat"/>
+<h2>Contacto</h2>
 
-</div>
+<a href="https://www.linkedin.com/in/juan-martin-michaux-163464242/">
+  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
----
+<a href="mailto:mjuammartin@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<div align="center">
+<p>mjuammartin@gmail.com</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0a1f,50:4c1d95,100:a855f7&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer"/>
 
 </div>
