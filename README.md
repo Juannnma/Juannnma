@@ -136,19 +136,6 @@ Inteligencia artificial · Automatización
 ---
 
 <div align="center">
-
-<h2>Contacto</h2>
-
-<a href="https://www.linkedin.com/in/juan-martin-michaux-163464242/">
-  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mjuammartin@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<p>mjuammartin@gmail.com</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer"/>
 
 </div>
