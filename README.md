@@ -110,17 +110,6 @@ Inteligencia artificial · Automatización
 </div>
 
 ---
-
-<h2 align="center">GitHub Activity</h2>
-
-<div align="center">
-
-<img width="48%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Juannnma&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="48%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juannnma&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
 <h3 align="center">Contribution Activity</h3>
 
 <div align="center">
@@ -134,7 +123,6 @@ Inteligencia artificial · Automatización
 </div>
 
 ---
-
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer"/>
 
