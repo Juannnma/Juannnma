@@ -10,7 +10,6 @@
 <a href="https://www.linkedin.com/in/juan-martin-michaux-163464242/">
   <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:mjuammartin@gmail.com">
   <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -21,26 +20,28 @@
 
 ## Sobre mí
 
-Desarrollador Full Stack y estudiante avanzado de Ingeniería en Informática en la Universidad de Mendoza, con experiencia profesional en el desarrollo de aplicaciones web, móviles y productos digitales.
+Soy desarrollador Full Stack y estudiante avanzado de Ingeniería en Informática en la Universidad de Mendoza, a una materia de finalizar mi carrera.
 
-Mi enfoque combina el desarrollo de software, la arquitectura de sistemas, la automatización de procesos y la inteligencia artificial aplicada.
+Cuento con experiencia en el desarrollo de soluciones tecnológicas para organismos públicos y empresas, participando desde el análisis de requerimientos y el diseño de arquitectura hasta la implementación de productos digitales.
 
-### Áreas de interés
+Actualmente, mi enfoque está orientado a la ingeniería de software, el desarrollo de sistemas escalables y la integración de inteligencia artificial y automatización en soluciones reales.
 
-<table align="center">
+### Áreas de especialización e interés
+
+<table align="center" width="100%">
 <tr>
 <td align="center" width="50%">
 
-**Backend Development**
+**Backend Engineering**
 
-APIs REST · Bases de datos · Arquitectura
+APIs REST · Arquitectura · Bases de datos
 
 </td>
 <td align="center" width="50%">
 
 **Full Stack Development**
 
-Web · Frontend · Mobile
+Web · Mobile · Integraciones
 
 </td>
 </tr>
@@ -49,14 +50,14 @@ Web · Frontend · Mobile
 
 **Product Engineering**
 
-Diseño e implementación de soluciones
+Diseño · Desarrollo · Soluciones digitales
 
 </td>
 <td align="center" width="50%">
 
 **AI & Automation**
 
-Inteligencia artificial · Automatización
+Agentes IA · LLMs · Automatización
 
 </td>
 </tr>
@@ -68,10 +69,10 @@ Inteligencia artificial · Automatización
 
 | Proyecto | Descripción |
 |---|---|
-| **Plataforma de Trámites Digitales** | Gobierno de Tucumán |
-| **Sistema de Gestión de Talleres** | Municipalidad de San Rafael |
-| **ZaTek** | Backend de una plataforma educativa |
-| **VitalWatch** | Monitoreo remoto de salud mediante wearables |
+| **Plataforma de Trámites Digitales** | Digitalización de procesos administrativos — Gobierno de Tucumán |
+| **Sistema de Gestión de Talleres** | Gestión de actividades culturales — Municipalidad de San Rafael |
+| **ZaTek** | Desarrollo backend de una plataforma educativa |
+| **VitalWatch** | Plataforma de monitoreo remoto de salud mediante wearables |
 | **Astoria** | Desarrollo web institucional |
 
 > **Nota sobre los repositorios**
@@ -110,20 +111,17 @@ Inteligencia artificial · Automatización
 </div>
 
 ---
-<h3 align="center">Contribution Activity</h3>
+
+## Contribution Activity
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg">
-  <img width="100%" alt="Contribution Activity" src="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg">
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg"/>
+    <img width="95%" alt="GitHub Contribution Activity" src="https://raw.githubusercontent.com/Juannnma/Juannnma/output/github-snake.svg"/>
+  </picture>
 </div>
 
----
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer"/>
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=80&section=footer"/>
 </div>
